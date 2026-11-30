@@ -1302,7 +1302,7 @@ def main() -> None:
         """
         <div class="header-banner">
             <h1>AI-Powered Student Performance Analytics</h1>
-            <p>Problem Statement PS2 &bull; Statistical Analysis, Early-Warning Risk Detection &amp; Gemini AI Advisory</p>
+            <p>Statistical Analysis, Early-Warning Risk Detection &amp; Gemini AI Advisory</p>
         </div>
         """,
         unsafe_allow_html=True,

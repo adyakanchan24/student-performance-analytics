@@ -1,0 +1,1801 @@
+student_id,semester,subject,marks,attendance_pct
+STU001,1,Mathematics,50,64.7
+STU001,1,Python Programming,85,64.7
+STU001,1,Data Structures,49,64.7
+STU001,1,Computer Networks,52,64.7
+STU001,1,Statistics,84,64.7
+STU001,2,Mathematics,75,68.9
+STU001,2,Python Programming,87,68.9
+STU001,2,Data Structures,58,68.9
+STU001,2,Computer Networks,67,68.9
+STU001,2,Statistics,80,68.9
+STU001,3,Mathematics,58,71.7
+STU001,3,Python Programming,69,71.7
+STU001,3,Data Structures,66,71.7
+STU001,3,Computer Networks,72,71.7
+STU001,3,Statistics,67,71.7
+STU002,1,Mathematics,57,84.4
+STU002,1,Python Programming,53,84.4
+STU002,1,Data Structures,50,84.4
+STU002,1,Computer Networks,44,84.4
+STU002,1,Statistics,57,84.4
+STU002,2,Mathematics,62,95.3
+STU002,2,Python Programming,49,95.3
+STU002,2,Data Structures,44,95.3
+STU002,2,Computer Networks,68,95.3
+STU002,2,Statistics,62,95.3
+STU002,3,Mathematics,62,82.5
+STU002,3,Python Programming,45,82.5
+STU002,3,Data Structures,50,82.5
+STU002,3,Computer Networks,58,82.5
+STU002,3,Statistics,59,82.5
+STU003,1,Mathematics,78,83.2
+STU003,1,Python Programming,90,83.2
+STU003,1,Data Structures,47,83.2
+STU003,1,Computer Networks,72,83.2
+STU003,1,Statistics,79,83.2
+STU003,2,Mathematics,80,77.4
+STU003,2,Python Programming,93,77.4
+STU003,2,Data Structures,58,77.4
+STU003,2,Computer Networks,83,77.4
+STU003,2,Statistics,74,77.4
+STU003,3,Mathematics,92,80.7
+STU003,3,Python Programming,84,80.7
+STU003,3,Data Structures,94,80.7
+STU003,3,Computer Networks,89,80.7
+STU003,3,Statistics,85,80.7
+STU004,1,Mathematics,80,98.9
+STU004,1,Python Programming,83,98.9
+STU004,1,Data Structures,73,98.9
+STU004,1,Computer Networks,91,98.9
+STU004,1,Statistics,72,98.9
+STU004,2,Mathematics,94,100.0
+STU004,2,Python Programming,100,100.0
+STU004,2,Data Structures,90,100.0
+STU004,2,Computer Networks,68,100.0
+STU004,2,Statistics,86,100.0
+STU004,3,Mathematics,91,100.0
+STU004,3,Python Programming,77,100.0
+STU004,3,Data Structures,72,100.0
+STU004,3,Computer Networks,83,100.0
+STU004,3,Statistics,74,100.0
+STU005,1,Mathematics,50,95.0
+STU005,1,Python Programming,20,95.0
+STU005,1,Data Structures,44,95.0
+STU005,1,Computer Networks,43,95.0
+STU005,1,Statistics,49,95.0
+STU005,2,Mathematics,51,84.9
+STU005,2,Python Programming,28,84.9
+STU005,2,Data Structures,57,84.9
+STU005,2,Computer Networks,47,84.9
+STU005,2,Statistics,54,84.9
+STU005,3,Mathematics,51,99.9
+STU005,3,Python Programming,50,99.9
+STU005,3,Data Structures,48,99.9
+STU005,3,Computer Networks,38,99.9
+STU005,3,Statistics,48,99.9
+STU006,1,Mathematics,41,89.6
+STU006,1,Python Programming,49,89.6
+STU006,1,Data Structures,63,89.6
+STU006,1,Computer Networks,42,89.6
+STU006,1,Statistics,44,89.6
+STU006,2,Mathematics,66,88.3
+STU006,2,Python Programming,61,88.3
+STU006,2,Data Structures,58,88.3
+STU006,2,Computer Networks,57,88.3
+STU006,2,Statistics,77,88.3
+STU006,3,Mathematics,49,86.0
+STU006,3,Python Programming,54,86.0
+STU006,3,Data Structures,64,86.0
+STU006,3,Computer Networks,36,86.0
+STU006,3,Statistics,42,86.0
+STU007,1,Mathematics,77,98.4
+STU007,1,Python Programming,74,98.4
+STU007,1,Data Structures,55,98.4
+STU007,1,Computer Networks,47,98.4
+STU007,1,Statistics,74,98.4
+STU007,2,Mathematics,76,100.0
+STU007,2,Python Programming,81,100.0
+STU007,2,Data Structures,73,100.0
+STU007,2,Computer Networks,77,100.0
+STU007,2,Statistics,68,100.0
+STU007,3,Mathematics,72,100.0
+STU007,3,Python Programming,81,100.0
+STU007,3,Data Structures,71,100.0
+STU007,3,Computer Networks,73,100.0
+STU007,3,Statistics,86,100.0
+STU008,1,Mathematics,34,64.2
+STU008,1,Python Programming,49,64.2
+STU008,1,Data Structures,61,64.2
+STU008,1,Computer Networks,52,64.2
+STU008,1,Statistics,60,64.2
+STU008,2,Mathematics,76,73.5
+STU008,2,Python Programming,62,73.5
+STU008,2,Data Structures,51,73.5
+STU008,2,Computer Networks,55,73.5
+STU008,2,Statistics,49,73.5
+STU008,3,Mathematics,79,73.9
+STU008,3,Python Programming,47,73.9
+STU008,3,Data Structures,63,73.9
+STU008,3,Computer Networks,49,73.9
+STU008,3,Statistics,68,73.9
+STU009,1,Mathematics,59,79.3
+STU009,1,Python Programming,59,79.3
+STU009,1,Data Structures,51,79.3
+STU009,1,Computer Networks,56,79.3
+STU009,1,Statistics,70,79.3
+STU009,2,Mathematics,80,78.7
+STU009,2,Python Programming,62,78.7
+STU009,2,Data Structures,49,78.7
+STU009,2,Computer Networks,75,78.7
+STU009,2,Statistics,64,78.7
+STU009,3,Mathematics,75,78.6
+STU009,3,Python Programming,90,78.6
+STU009,3,Data Structures,89,78.6
+STU009,3,Computer Networks,70,78.6
+STU009,3,Statistics,74,78.6
+STU010,1,Mathematics,52,74.1
+STU010,1,Python Programming,55,74.1
+STU010,1,Data Structures,41,74.1
+STU010,1,Computer Networks,35,74.1
+STU010,1,Statistics,33,74.1
+STU010,2,Mathematics,72,71.6
+STU010,2,Python Programming,63,71.6
+STU010,2,Data Structures,40,71.6
+STU010,2,Computer Networks,54,71.6
+STU010,2,Statistics,50,71.6
+STU010,3,Mathematics,54,78.0
+STU010,3,Python Programming,67,78.0
+STU010,3,Data Structures,43,78.0
+STU010,3,Computer Networks,55,78.0
+STU010,3,Statistics,84,78.0
+STU011,1,Mathematics,82,78.5
+STU011,1,Python Programming,75,78.5
+STU011,1,Data Structures,72,78.5
+STU011,1,Computer Networks,67,78.5
+STU011,1,Statistics,82,78.5
+STU011,2,Mathematics,83,84.8
+STU011,2,Python Programming,75,84.8
+STU011,2,Data Structures,81,84.8
+STU011,2,Computer Networks,74,84.8
+STU011,2,Statistics,90,84.8
+STU011,3,Mathematics,60,70.8
+STU011,3,Python Programming,87,70.8
+STU011,3,Data Structures,81,70.8
+STU011,3,Computer Networks,65,70.8
+STU011,3,Statistics,61,70.8
+STU012,1,Mathematics,79,77.9
+STU012,1,Python Programming,68,77.9
+STU012,1,Data Structures,77,77.9
+STU012,1,Computer Networks,57,77.9
+STU012,1,Statistics,73,77.9
+STU012,2,Mathematics,79,72.2
+STU012,2,Python Programming,81,72.2
+STU012,2,Data Structures,66,72.2
+STU012,2,Computer Networks,82,72.2
+STU012,2,Statistics,93,72.2
+STU012,3,Mathematics,73,72.0
+STU012,3,Python Programming,88,72.0
+STU012,3,Data Structures,68,72.0
+STU012,3,Computer Networks,88,72.0
+STU012,3,Statistics,78,72.0
+STU013,1,Mathematics,59,86.9
+STU013,1,Python Programming,63,86.9
+STU013,1,Data Structures,70,86.9
+STU013,1,Computer Networks,51,86.9
+STU013,1,Statistics,76,86.9
+STU013,2,Mathematics,60,82.1
+STU013,2,Python Programming,50,82.1
+STU013,2,Data Structures,57,82.1
+STU013,2,Computer Networks,69,82.1
+STU013,2,Statistics,68,82.1
+STU013,3,Mathematics,63,90.5
+STU013,3,Python Programming,79,90.5
+STU013,3,Data Structures,76,90.5
+STU013,3,Computer Networks,75,90.5
+STU013,3,Statistics,79,90.5
+STU014,1,Mathematics,77,79.4
+STU014,1,Python Programming,71,79.4
+STU014,1,Data Structures,67,79.4
+STU014,1,Computer Networks,65,79.4
+STU014,1,Statistics,72,79.4
+STU014,2,Mathematics,75,81.7
+STU014,2,Python Programming,90,81.7
+STU014,2,Data Structures,87,81.7
+STU014,2,Computer Networks,79,81.7
+STU014,2,Statistics,77,81.7
+STU014,3,Mathematics,84,76.7
+STU014,3,Python Programming,86,76.7
+STU014,3,Data Structures,72,76.7
+STU014,3,Computer Networks,84,76.7
+STU014,3,Statistics,71,76.7
+STU015,1,Mathematics,71,66.3
+STU015,1,Python Programming,43,66.3
+STU015,1,Data Structures,53,66.3
+STU015,1,Computer Networks,63,66.3
+STU015,1,Statistics,58,66.3
+STU015,2,Mathematics,62,67.6
+STU015,2,Python Programming,72,67.6
+STU015,2,Data Structures,84,67.6
+STU015,2,Computer Networks,56,67.6
+STU015,2,Statistics,74,67.6
+STU015,3,Mathematics,69,57.6
+STU015,3,Python Programming,67,57.6
+STU015,3,Data Structures,78,57.6
+STU015,3,Computer Networks,73,57.6
+STU015,3,Statistics,56,57.6
+STU016,1,Mathematics,47,76.9
+STU016,1,Python Programming,46,76.9
+STU016,1,Data Structures,56,76.9
+STU016,1,Computer Networks,59,76.9
+STU016,1,Statistics,59,76.9
+STU016,2,Mathematics,54,69.8
+STU016,2,Python Programming,36,69.8
+STU016,2,Data Structures,53,69.8
+STU016,2,Computer Networks,42,69.8
+STU016,2,Statistics,40,69.8
+STU016,3,Mathematics,72,72.4
+STU016,3,Python Programming,52,72.4
+STU016,3,Data Structures,55,72.4
+STU016,3,Computer Networks,58,72.4
+STU016,3,Statistics,52,72.4
+STU017,1,Mathematics,85,83.5
+STU017,1,Python Programming,60,83.5
+STU017,1,Data Structures,44,83.5
+STU017,1,Computer Networks,85,83.5
+STU017,1,Statistics,98,83.5
+STU017,2,Mathematics,69,81.0
+STU017,2,Python Programming,69,81.0
+STU017,2,Data Structures,58,81.0
+STU017,2,Computer Networks,76,81.0
+STU017,2,Statistics,78,81.0
+STU017,3,Mathematics,78,98.1
+STU017,3,Python Programming,72,98.1
+STU017,3,Data Structures,72,98.1
+STU017,3,Computer Networks,80,98.1
+STU017,3,Statistics,60,98.1
+STU018,1,Mathematics,56,97.8
+STU018,1,Python Programming,74,97.8
+STU018,1,Data Structures,44,97.8
+STU018,1,Computer Networks,62,97.8
+STU018,1,Statistics,62,97.8
+STU018,2,Mathematics,55,96.6
+STU018,2,Python Programming,41,96.6
+STU018,2,Data Structures,56,96.6
+STU018,2,Computer Networks,48,96.6
+STU018,2,Statistics,56,96.6
+STU018,3,Mathematics,61,79.1
+STU018,3,Python Programming,50,79.1
+STU018,3,Data Structures,28,79.1
+STU018,3,Computer Networks,62,79.1
+STU018,3,Statistics,60,79.1
+STU019,1,Mathematics,86,100.0
+STU019,1,Python Programming,100,100.0
+STU019,1,Data Structures,84,100.0
+STU019,1,Computer Networks,84,100.0
+STU019,1,Statistics,82,100.0
+STU019,2,Mathematics,80,100.0
+STU019,2,Python Programming,80,100.0
+STU019,2,Data Structures,77,100.0
+STU019,2,Computer Networks,91,100.0
+STU019,2,Statistics,100,100.0
+STU019,3,Mathematics,83,100.0
+STU019,3,Python Programming,94,100.0
+STU019,3,Data Structures,60,100.0
+STU019,3,Computer Networks,75,100.0
+STU019,3,Statistics,79,100.0
+STU020,1,Mathematics,67,95.3
+STU020,1,Python Programming,79,95.3
+STU020,1,Data Structures,64,95.3
+STU020,1,Computer Networks,57,95.3
+STU020,1,Statistics,69,95.3
+STU020,2,Mathematics,77,94.4
+STU020,2,Python Programming,69,94.4
+STU020,2,Data Structures,75,94.4
+STU020,2,Computer Networks,70,94.4
+STU020,2,Statistics,80,94.4
+STU020,3,Mathematics,60,100.0
+STU020,3,Python Programming,56,100.0
+STU020,3,Data Structures,76,100.0
+STU020,3,Computer Networks,67,100.0
+STU020,3,Statistics,63,100.0
+STU021,1,Mathematics,47,77.0
+STU021,1,Python Programming,52,77.0
+STU021,1,Data Structures,74,77.0
+STU021,1,Computer Networks,63,77.0
+STU021,1,Statistics,71,77.0
+STU021,2,Mathematics,66,86.7
+STU021,2,Python Programming,70,86.7
+STU021,2,Data Structures,61,86.7
+STU021,2,Computer Networks,67,86.7
+STU021,2,Statistics,68,86.7
+STU021,3,Mathematics,47,84.9
+STU021,3,Python Programming,79,84.9
+STU021,3,Data Structures,79,84.9
+STU021,3,Computer Networks,58,84.9
+STU021,3,Statistics,52,84.9
+STU022,1,Mathematics,62,79.3
+STU022,1,Python Programming,52,79.3
+STU022,1,Data Structures,44,79.3
+STU022,1,Computer Networks,54,79.3
+STU022,1,Statistics,54,79.3
+STU022,2,Mathematics,70,84.3
+STU022,2,Python Programming,49,84.3
+STU022,2,Data Structures,64,84.3
+STU022,2,Computer Networks,63,84.3
+STU022,2,Statistics,64,84.3
+STU022,3,Mathematics,69,79.6
+STU022,3,Python Programming,65,79.6
+STU022,3,Data Structures,42,79.6
+STU022,3,Computer Networks,62,79.6
+STU022,3,Statistics,58,79.6
+STU023,1,Mathematics,91,67.6
+STU023,1,Python Programming,79,67.6
+STU023,1,Data Structures,88,67.6
+STU023,1,Computer Networks,76,67.6
+STU023,1,Statistics,81,67.6
+STU023,2,Mathematics,64,62.7
+STU023,2,Python Programming,76,62.7
+STU023,2,Data Structures,74,62.7
+STU023,2,Computer Networks,93,62.7
+STU023,2,Statistics,87,62.7
+STU023,3,Mathematics,79,63.9
+STU023,3,Python Programming,69,63.9
+STU023,3,Data Structures,76,63.9
+STU023,3,Computer Networks,71,63.9
+STU023,3,Statistics,69,63.9
+STU024,1,Mathematics,61,77.5
+STU024,1,Python Programming,72,77.5
+STU024,1,Data Structures,70,77.5
+STU024,1,Computer Networks,71,77.5
+STU024,1,Statistics,64,77.5
+STU024,2,Mathematics,70,84.9
+STU024,2,Python Programming,78,84.9
+STU024,2,Data Structures,74,84.9
+STU024,2,Computer Networks,63,84.9
+STU024,2,Statistics,54,84.9
+STU024,3,Mathematics,63,86.7
+STU024,3,Python Programming,70,86.7
+STU024,3,Data Structures,61,86.7
+STU024,3,Computer Networks,60,86.7
+STU024,3,Statistics,73,86.7
+STU025,1,Mathematics,47,75.0
+STU025,1,Python Programming,53,75.0
+STU025,1,Data Structures,70,75.0
+STU025,1,Computer Networks,45,75.0
+STU025,1,Statistics,38,75.0
+STU025,2,Mathematics,57,75.1
+STU025,2,Python Programming,70,75.1
+STU025,2,Data Structures,29,75.1
+STU025,2,Computer Networks,61,75.1
+STU025,2,Statistics,75,75.1
+STU025,3,Mathematics,50,71.3
+STU025,3,Python Programming,55,71.3
+STU025,3,Data Structures,70,71.3
+STU025,3,Computer Networks,76,71.3
+STU025,3,Statistics,57,71.3
+STU026,1,Mathematics,61,84.9
+STU026,1,Python Programming,62,84.9
+STU026,1,Data Structures,63,84.9
+STU026,1,Computer Networks,92,84.9
+STU026,1,Statistics,72,84.9
+STU026,2,Mathematics,57,79.3
+STU026,2,Python Programming,70,79.3
+STU026,2,Data Structures,59,79.3
+STU026,2,Computer Networks,63,79.3
+STU026,2,Statistics,63,79.3
+STU026,3,Mathematics,70,73.8
+STU026,3,Python Programming,53,73.8
+STU026,3,Data Structures,46,73.8
+STU026,3,Computer Networks,61,73.8
+STU026,3,Statistics,66,73.8
+STU027,1,Mathematics,66,70.5
+STU027,1,Python Programming,63,70.5
+STU027,1,Data Structures,66,70.5
+STU027,1,Computer Networks,70,70.5
+STU027,1,Statistics,61,70.5
+STU027,2,Mathematics,53,69.4
+STU027,2,Python Programming,71,69.4
+STU027,2,Data Structures,67,69.4
+STU027,2,Computer Networks,69,69.4
+STU027,2,Statistics,73,69.4
+STU027,3,Mathematics,64,77.2
+STU027,3,Python Programming,64,77.2
+STU027,3,Data Structures,76,77.2
+STU027,3,Computer Networks,86,77.2
+STU027,3,Statistics,73,77.2
+STU028,1,Mathematics,64,77.3
+STU028,1,Python Programming,64,77.3
+STU028,1,Data Structures,67,77.3
+STU028,1,Computer Networks,64,77.3
+STU028,1,Statistics,81,77.3
+STU028,2,Mathematics,57,81.8
+STU028,2,Python Programming,75,81.8
+STU028,2,Data Structures,70,81.8
+STU028,2,Computer Networks,68,81.8
+STU028,2,Statistics,89,81.8
+STU028,3,Mathematics,63,89.9
+STU028,3,Python Programming,75,89.9
+STU028,3,Data Structures,62,89.9
+STU028,3,Computer Networks,66,89.9
+STU028,3,Statistics,81,89.9
+STU029,1,Mathematics,87,96.6
+STU029,1,Python Programming,89,96.6
+STU029,1,Data Structures,78,96.6
+STU029,1,Computer Networks,87,96.6
+STU029,1,Statistics,58,96.6
+STU029,2,Mathematics,70,92.4
+STU029,2,Python Programming,73,92.4
+STU029,2,Data Structures,92,92.4
+STU029,2,Computer Networks,72,92.4
+STU029,2,Statistics,81,92.4
+STU029,3,Mathematics,83,95.0
+STU029,3,Python Programming,89,95.0
+STU029,3,Data Structures,92,95.0
+STU029,3,Computer Networks,80,95.0
+STU029,3,Statistics,85,95.0
+STU030,1,Mathematics,82,87.3
+STU030,1,Python Programming,74,87.3
+STU030,1,Data Structures,79,87.3
+STU030,1,Computer Networks,76,87.3
+STU030,1,Statistics,86,87.3
+STU030,2,Mathematics,45,85.2
+STU030,2,Python Programming,78,85.2
+STU030,2,Data Structures,35,85.2
+STU030,2,Computer Networks,56,85.2
+STU030,2,Statistics,80,85.2
+STU030,3,Mathematics,89,78.1
+STU030,3,Python Programming,70,78.1
+STU030,3,Data Structures,95,78.1
+STU030,3,Computer Networks,73,78.1
+STU030,3,Statistics,80,78.1
+STU031,1,Mathematics,91,76.4
+STU031,1,Python Programming,91,76.4
+STU031,1,Data Structures,76,76.4
+STU031,1,Computer Networks,88,76.4
+STU031,1,Statistics,86,76.4
+STU031,2,Mathematics,95,80.4
+STU031,2,Python Programming,97,80.4
+STU031,2,Data Structures,99,80.4
+STU031,2,Computer Networks,84,80.4
+STU031,2,Statistics,87,80.4
+STU031,3,Mathematics,100,75.1
+STU031,3,Python Programming,100,75.1
+STU031,3,Data Structures,80,75.1
+STU031,3,Computer Networks,98,75.1
+STU031,3,Statistics,100,75.1
+STU032,1,Mathematics,60,66.0
+STU032,1,Python Programming,52,66.0
+STU032,1,Data Structures,48,66.0
+STU032,1,Computer Networks,63,66.0
+STU032,1,Statistics,72,66.0
+STU032,2,Mathematics,66,74.8
+STU032,2,Python Programming,69,74.8
+STU032,2,Data Structures,61,74.8
+STU032,2,Computer Networks,62,74.8
+STU032,2,Statistics,72,74.8
+STU032,3,Mathematics,67,69.1
+STU032,3,Python Programming,60,69.1
+STU032,3,Data Structures,61,69.1
+STU032,3,Computer Networks,66,69.1
+STU032,3,Statistics,58,69.1
+STU033,1,Mathematics,68,60.3
+STU033,1,Python Programming,47,60.3
+STU033,1,Data Structures,34,60.3
+STU033,1,Computer Networks,41,60.3
+STU033,1,Statistics,44,60.3
+STU033,2,Mathematics,63,64.4
+STU033,2,Python Programming,59,64.4
+STU033,2,Data Structures,57,64.4
+STU033,2,Computer Networks,59,64.4
+STU033,2,Statistics,64,64.4
+STU033,3,Mathematics,52,57.1
+STU033,3,Python Programming,51,57.1
+STU033,3,Data Structures,60,57.1
+STU033,3,Computer Networks,62,57.1
+STU033,3,Statistics,55,57.1
+STU034,1,Mathematics,53,75.0
+STU034,1,Python Programming,62,75.0
+STU034,1,Data Structures,45,75.0
+STU034,1,Computer Networks,59,75.0
+STU034,1,Statistics,61,75.0
+STU034,2,Mathematics,58,82.9
+STU034,2,Python Programming,48,82.9
+STU034,2,Data Structures,45,82.9
+STU034,2,Computer Networks,49,82.9
+STU034,2,Statistics,63,82.9
+STU034,3,Mathematics,54,75.9
+STU034,3,Python Programming,56,75.9
+STU034,3,Data Structures,77,75.9
+STU034,3,Computer Networks,40,75.9
+STU034,3,Statistics,71,75.9
+STU035,1,Mathematics,78,81.9
+STU035,1,Python Programming,71,81.9
+STU035,1,Data Structures,85,81.9
+STU035,1,Computer Networks,67,81.9
+STU035,1,Statistics,86,81.9
+STU035,2,Mathematics,79,78.1
+STU035,2,Python Programming,88,78.1
+STU035,2,Data Structures,70,78.1
+STU035,2,Computer Networks,70,78.1
+STU035,2,Statistics,64,78.1
+STU035,3,Mathematics,77,73.4
+STU035,3,Python Programming,87,73.4
+STU035,3,Data Structures,100,73.4
+STU035,3,Computer Networks,67,73.4
+STU035,3,Statistics,90,73.4
+STU036,1,Mathematics,86,100.0
+STU036,1,Python Programming,86,100.0
+STU036,1,Data Structures,79,100.0
+STU036,1,Computer Networks,70,100.0
+STU036,1,Statistics,71,100.0
+STU036,2,Mathematics,88,97.1
+STU036,2,Python Programming,94,97.1
+STU036,2,Data Structures,86,97.1
+STU036,2,Computer Networks,79,97.1
+STU036,2,Statistics,100,97.1
+STU036,3,Mathematics,100,100.0
+STU036,3,Python Programming,100,100.0
+STU036,3,Data Structures,96,100.0
+STU036,3,Computer Networks,97,100.0
+STU036,3,Statistics,99,100.0
+STU037,1,Mathematics,55,77.9
+STU037,1,Python Programming,75,77.9
+STU037,1,Data Structures,69,77.9
+STU037,1,Computer Networks,76,77.9
+STU037,1,Statistics,62,77.9
+STU037,2,Mathematics,67,84.2
+STU037,2,Python Programming,76,84.2
+STU037,2,Data Structures,59,84.2
+STU037,2,Computer Networks,67,84.2
+STU037,2,Statistics,57,84.2
+STU037,3,Mathematics,67,82.3
+STU037,3,Python Programming,67,82.3
+STU037,3,Data Structures,64,82.3
+STU037,3,Computer Networks,85,82.3
+STU037,3,Statistics,69,82.3
+STU038,1,Mathematics,54,88.3
+STU038,1,Python Programming,49,88.3
+STU038,1,Data Structures,68,88.3
+STU038,1,Computer Networks,53,88.3
+STU038,1,Statistics,71,88.3
+STU038,2,Mathematics,60,92.5
+STU038,2,Python Programming,76,92.5
+STU038,2,Data Structures,34,92.5
+STU038,2,Computer Networks,38,92.5
+STU038,2,Statistics,56,92.5
+STU038,3,Mathematics,60,98.5
+STU038,3,Python Programming,73,98.5
+STU038,3,Data Structures,71,98.5
+STU038,3,Computer Networks,64,98.5
+STU038,3,Statistics,74,98.5
+STU039,1,Mathematics,56,79.8
+STU039,1,Python Programming,54,79.8
+STU039,1,Data Structures,66,79.8
+STU039,1,Computer Networks,28,79.8
+STU039,1,Statistics,41,79.8
+STU039,2,Mathematics,39,76.3
+STU039,2,Python Programming,44,76.3
+STU039,2,Data Structures,43,76.3
+STU039,2,Computer Networks,77,76.3
+STU039,2,Statistics,73,76.3
+STU039,3,Mathematics,37,73.0
+STU039,3,Python Programming,54,73.0
+STU039,3,Data Structures,43,73.0
+STU039,3,Computer Networks,53,73.0
+STU039,3,Statistics,41,73.0
+STU040,1,Mathematics,76,71.6
+STU040,1,Python Programming,57,71.6
+STU040,1,Data Structures,77,71.6
+STU040,1,Computer Networks,62,71.6
+STU040,1,Statistics,79,71.6
+STU040,2,Mathematics,76,67.1
+STU040,2,Python Programming,77,67.1
+STU040,2,Data Structures,68,67.1
+STU040,2,Computer Networks,86,67.1
+STU040,2,Statistics,83,67.1
+STU040,3,Mathematics,98,82.9
+STU040,3,Python Programming,65,82.9
+STU040,3,Data Structures,66,82.9
+STU040,3,Computer Networks,91,82.9
+STU040,3,Statistics,69,82.9
+STU041,1,Mathematics,72,74.0
+STU041,1,Python Programming,66,74.0
+STU041,1,Data Structures,64,74.0
+STU041,1,Computer Networks,64,74.0
+STU041,1,Statistics,66,74.0
+STU041,2,Mathematics,74,77.5
+STU041,2,Python Programming,76,77.5
+STU041,2,Data Structures,69,77.5
+STU041,2,Computer Networks,50,77.5
+STU041,2,Statistics,66,77.5
+STU041,3,Mathematics,83,60.6
+STU041,3,Python Programming,69,60.6
+STU041,3,Data Structures,80,60.6
+STU041,3,Computer Networks,72,60.6
+STU041,3,Statistics,79,60.6
+STU042,1,Mathematics,66,77.7
+STU042,1,Python Programming,76,77.7
+STU042,1,Data Structures,74,77.7
+STU042,1,Computer Networks,64,77.7
+STU042,1,Statistics,62,77.7
+STU042,2,Mathematics,65,77.2
+STU042,2,Python Programming,72,77.2
+STU042,2,Data Structures,75,77.2
+STU042,2,Computer Networks,77,77.2
+STU042,2,Statistics,89,77.2
+STU042,3,Mathematics,74,79.5
+STU042,3,Python Programming,88,79.5
+STU042,3,Data Structures,77,79.5
+STU042,3,Computer Networks,73,79.5
+STU042,3,Statistics,62,79.5
+STU043,1,Mathematics,78,100.0
+STU043,1,Python Programming,53,100.0
+STU043,1,Data Structures,62,100.0
+STU043,1,Computer Networks,53,100.0
+STU043,1,Statistics,57,100.0
+STU043,2,Mathematics,60,100.0
+STU043,2,Python Programming,74,100.0
+STU043,2,Data Structures,63,100.0
+STU043,2,Computer Networks,71,100.0
+STU043,2,Statistics,62,100.0
+STU043,3,Mathematics,72,97.2
+STU043,3,Python Programming,71,97.2
+STU043,3,Data Structures,68,97.2
+STU043,3,Computer Networks,79,97.2
+STU043,3,Statistics,81,97.2
+STU044,1,Mathematics,66,71.3
+STU044,1,Python Programming,59,71.3
+STU044,1,Data Structures,79,71.3
+STU044,1,Computer Networks,68,71.3
+STU044,1,Statistics,65,71.3
+STU044,2,Mathematics,75,62.4
+STU044,2,Python Programming,66,62.4
+STU044,2,Data Structures,66,62.4
+STU044,2,Computer Networks,51,62.4
+STU044,2,Statistics,67,62.4
+STU044,3,Mathematics,72,79.8
+STU044,3,Python Programming,71,79.8
+STU044,3,Data Structures,52,79.8
+STU044,3,Computer Networks,77,79.8
+STU044,3,Statistics,86,79.8
+STU045,1,Mathematics,59,85.8
+STU045,1,Python Programming,68,85.8
+STU045,1,Data Structures,45,85.8
+STU045,1,Computer Networks,73,85.8
+STU045,1,Statistics,77,85.8
+STU045,2,Mathematics,82,82.4
+STU045,2,Python Programming,41,82.4
+STU045,2,Data Structures,63,82.4
+STU045,2,Computer Networks,56,82.4
+STU045,2,Statistics,78,82.4
+STU045,3,Mathematics,92,96.3
+STU045,3,Python Programming,71,96.3
+STU045,3,Data Structures,75,96.3
+STU045,3,Computer Networks,57,96.3
+STU045,3,Statistics,87,96.3
+STU046,1,Mathematics,51,72.9
+STU046,1,Python Programming,68,72.9
+STU046,1,Data Structures,73,72.9
+STU046,1,Computer Networks,67,72.9
+STU046,1,Statistics,51,72.9
+STU046,2,Mathematics,56,67.9
+STU046,2,Python Programming,75,67.9
+STU046,2,Data Structures,66,67.9
+STU046,2,Computer Networks,69,67.9
+STU046,2,Statistics,86,67.9
+STU046,3,Mathematics,73,88.4
+STU046,3,Python Programming,67,88.4
+STU046,3,Data Structures,77,88.4
+STU046,3,Computer Networks,78,88.4
+STU046,3,Statistics,71,88.4
+STU047,1,Mathematics,73,92.6
+STU047,1,Python Programming,88,92.6
+STU047,1,Data Structures,76,92.6
+STU047,1,Computer Networks,76,92.6
+STU047,1,Statistics,87,92.6
+STU047,2,Mathematics,88,100.0
+STU047,2,Python Programming,78,100.0
+STU047,2,Data Structures,75,100.0
+STU047,2,Computer Networks,77,100.0
+STU047,2,Statistics,81,100.0
+STU047,3,Mathematics,91,90.0
+STU047,3,Python Programming,78,90.0
+STU047,3,Data Structures,84,90.0
+STU047,3,Computer Networks,70,90.0
+STU047,3,Statistics,97,90.0
+STU048,1,Mathematics,77,79.8
+STU048,1,Python Programming,71,79.8
+STU048,1,Data Structures,49,79.8
+STU048,1,Computer Networks,66,79.8
+STU048,1,Statistics,73,79.8
+STU048,2,Mathematics,88,88.4
+STU048,2,Python Programming,84,88.4
+STU048,2,Data Structures,42,88.4
+STU048,2,Computer Networks,68,88.4
+STU048,2,Statistics,73,88.4
+STU048,3,Mathematics,62,93.2
+STU048,3,Python Programming,75,93.2
+STU048,3,Data Structures,60,93.2
+STU048,3,Computer Networks,64,93.2
+STU048,3,Statistics,88,93.2
+STU049,1,Mathematics,91,72.9
+STU049,1,Python Programming,77,72.9
+STU049,1,Data Structures,67,72.9
+STU049,1,Computer Networks,76,72.9
+STU049,1,Statistics,59,72.9
+STU049,2,Mathematics,72,80.0
+STU049,2,Python Programming,71,80.0
+STU049,2,Data Structures,81,80.0
+STU049,2,Computer Networks,78,80.0
+STU049,2,Statistics,85,80.0
+STU049,3,Mathematics,100,82.8
+STU049,3,Python Programming,62,82.8
+STU049,3,Data Structures,89,82.8
+STU049,3,Computer Networks,91,82.8
+STU049,3,Statistics,71,82.8
+STU050,1,Mathematics,68,85.5
+STU050,1,Python Programming,65,85.5
+STU050,1,Data Structures,63,85.5
+STU050,1,Computer Networks,70,85.5
+STU050,1,Statistics,83,85.5
+STU050,2,Mathematics,79,84.1
+STU050,2,Python Programming,75,84.1
+STU050,2,Data Structures,74,84.1
+STU050,2,Computer Networks,65,84.1
+STU050,2,Statistics,61,84.1
+STU050,3,Mathematics,67,78.0
+STU050,3,Python Programming,63,78.0
+STU050,3,Data Structures,35,78.0
+STU050,3,Computer Networks,54,78.0
+STU050,3,Statistics,80,78.0
+STU051,1,Mathematics,81,69.9
+STU051,1,Python Programming,64,69.9
+STU051,1,Data Structures,66,69.9
+STU051,1,Computer Networks,88,69.9
+STU051,1,Statistics,82,69.9
+STU051,2,Mathematics,74,74.0
+STU051,2,Python Programming,67,74.0
+STU051,2,Data Structures,62,74.0
+STU051,2,Computer Networks,82,74.0
+STU051,2,Statistics,69,74.0
+STU051,3,Mathematics,83,85.0
+STU051,3,Python Programming,88,85.0
+STU051,3,Data Structures,69,85.0
+STU051,3,Computer Networks,69,85.0
+STU051,3,Statistics,85,85.0
+STU052,1,Mathematics,60,81.3
+STU052,1,Python Programming,59,81.3
+STU052,1,Data Structures,53,81.3
+STU052,1,Computer Networks,73,81.3
+STU052,1,Statistics,86,81.3
+STU052,2,Mathematics,75,82.2
+STU052,2,Python Programming,96,82.2
+STU052,2,Data Structures,59,82.2
+STU052,2,Computer Networks,70,82.2
+STU052,2,Statistics,94,82.2
+STU052,3,Mathematics,85,91.2
+STU052,3,Python Programming,88,91.2
+STU052,3,Data Structures,71,91.2
+STU052,3,Computer Networks,88,91.2
+STU052,3,Statistics,69,91.2
+STU053,1,Mathematics,45,75.0
+STU053,1,Python Programming,38,75.0
+STU053,1,Data Structures,31,75.0
+STU053,1,Computer Networks,40,75.0
+STU053,1,Statistics,35,75.0
+STU053,2,Mathematics,37,79.0
+STU053,2,Python Programming,42,79.0
+STU053,2,Data Structures,39,79.0
+STU053,2,Computer Networks,60,79.0
+STU053,2,Statistics,53,79.0
+STU053,3,Mathematics,48,73.0
+STU053,3,Python Programming,67,73.0
+STU053,3,Data Structures,46,73.0
+STU053,3,Computer Networks,47,73.0
+STU053,3,Statistics,55,73.0
+STU054,1,Mathematics,59,63.0
+STU054,1,Python Programming,48,63.0
+STU054,1,Data Structures,67,63.0
+STU054,1,Computer Networks,51,63.0
+STU054,1,Statistics,38,63.0
+STU054,2,Mathematics,56,64.3
+STU054,2,Python Programming,52,64.3
+STU054,2,Data Structures,65,64.3
+STU054,2,Computer Networks,68,64.3
+STU054,2,Statistics,57,64.3
+STU054,3,Mathematics,63,76.4
+STU054,3,Python Programming,69,76.4
+STU054,3,Data Structures,45,76.4
+STU054,3,Computer Networks,78,76.4
+STU054,3,Statistics,51,76.4
+STU055,1,Mathematics,70,65.5
+STU055,1,Python Programming,52,65.5
+STU055,1,Data Structures,61,65.5
+STU055,1,Computer Networks,56,65.5
+STU055,1,Statistics,55,65.5
+STU055,2,Mathematics,50,62.6
+STU055,2,Python Programming,62,62.6
+STU055,2,Data Structures,59,62.6
+STU055,2,Computer Networks,40,62.6
+STU055,2,Statistics,52,62.6
+STU055,3,Mathematics,51,64.3
+STU055,3,Python Programming,49,64.3
+STU055,3,Data Structures,62,64.3
+STU055,3,Computer Networks,64,64.3
+STU055,3,Statistics,57,64.3
+STU056,1,Mathematics,46,80.5
+STU056,1,Python Programming,47,80.5
+STU056,1,Data Structures,48,80.5
+STU056,1,Computer Networks,44,80.5
+STU056,1,Statistics,60,80.5
+STU056,2,Mathematics,58,81.7
+STU056,2,Python Programming,63,81.7
+STU056,2,Data Structures,57,81.7
+STU056,2,Computer Networks,44,81.7
+STU056,2,Statistics,49,81.7
+STU056,3,Mathematics,65,81.0
+STU056,3,Python Programming,72,81.0
+STU056,3,Data Structures,57,81.0
+STU056,3,Computer Networks,65,81.0
+STU056,3,Statistics,55,81.0
+STU057,1,Mathematics,74,88.4
+STU057,1,Python Programming,53,88.4
+STU057,1,Data Structures,57,88.4
+STU057,1,Computer Networks,48,88.4
+STU057,1,Statistics,51,88.4
+STU057,2,Mathematics,73,98.8
+STU057,2,Python Programming,71,98.8
+STU057,2,Data Structures,68,98.8
+STU057,2,Computer Networks,83,98.8
+STU057,2,Statistics,59,98.8
+STU057,3,Mathematics,57,100.0
+STU057,3,Python Programming,67,100.0
+STU057,3,Data Structures,82,100.0
+STU057,3,Computer Networks,74,100.0
+STU057,3,Statistics,74,100.0
+STU058,1,Mathematics,84,84.8
+STU058,1,Python Programming,85,84.8
+STU058,1,Data Structures,84,84.8
+STU058,1,Computer Networks,77,84.8
+STU058,1,Statistics,92,84.8
+STU058,2,Mathematics,83,82.3
+STU058,2,Python Programming,95,82.3
+STU058,2,Data Structures,88,82.3
+STU058,2,Computer Networks,96,82.3
+STU058,2,Statistics,100,82.3
+STU058,3,Mathematics,100,80.8
+STU058,3,Python Programming,92,80.8
+STU058,3,Data Structures,97,80.8
+STU058,3,Computer Networks,75,80.8
+STU058,3,Statistics,82,80.8
+STU059,1,Mathematics,66,81.9
+STU059,1,Python Programming,36,81.9
+STU059,1,Data Structures,61,81.9
+STU059,1,Computer Networks,53,81.9
+STU059,1,Statistics,54,81.9
+STU059,2,Mathematics,59,73.2
+STU059,2,Python Programming,37,73.2
+STU059,2,Data Structures,50,73.2
+STU059,2,Computer Networks,50,73.2
+STU059,2,Statistics,65,73.2
+STU059,3,Mathematics,70,78.0
+STU059,3,Python Programming,62,78.0
+STU059,3,Data Structures,50,78.0
+STU059,3,Computer Networks,53,78.0
+STU059,3,Statistics,43,78.0
+STU060,1,Mathematics,81,87.9
+STU060,1,Python Programming,100,87.9
+STU060,1,Data Structures,66,87.9
+STU060,1,Computer Networks,77,87.9
+STU060,1,Statistics,99,87.9
+STU060,2,Mathematics,83,85.4
+STU060,2,Python Programming,84,85.4
+STU060,2,Data Structures,73,85.4
+STU060,2,Computer Networks,80,85.4
+STU060,2,Statistics,68,85.4
+STU060,3,Mathematics,68,87.7
+STU060,3,Python Programming,93,87.7
+STU060,3,Data Structures,85,87.7
+STU060,3,Computer Networks,75,87.7
+STU060,3,Statistics,83,87.7
+STU061,1,Mathematics,59,92.9
+STU061,1,Python Programming,40,92.9
+STU061,1,Data Structures,51,92.9
+STU061,1,Computer Networks,40,92.9
+STU061,1,Statistics,51,92.9
+STU061,2,Mathematics,34,95.7
+STU061,2,Python Programming,35,95.7
+STU061,2,Data Structures,41,95.7
+STU061,2,Computer Networks,35,95.7
+STU061,2,Statistics,55,95.7
+STU061,3,Mathematics,54,99.6
+STU061,3,Python Programming,40,99.6
+STU061,3,Data Structures,44,99.6
+STU061,3,Computer Networks,51,99.6
+STU061,3,Statistics,30,99.6
+STU062,1,Mathematics,64,82.4
+STU062,1,Python Programming,71,82.4
+STU062,1,Data Structures,57,82.4
+STU062,1,Computer Networks,54,82.4
+STU062,1,Statistics,40,82.4
+STU062,2,Mathematics,65,80.9
+STU062,2,Python Programming,57,80.9
+STU062,2,Data Structures,56,80.9
+STU062,2,Computer Networks,68,80.9
+STU062,2,Statistics,52,80.9
+STU062,3,Mathematics,86,78.0
+STU062,3,Python Programming,77,78.0
+STU062,3,Data Structures,65,78.0
+STU062,3,Computer Networks,55,78.0
+STU062,3,Statistics,62,78.0
+STU063,1,Mathematics,67,77.5
+STU063,1,Python Programming,64,77.5
+STU063,1,Data Structures,49,77.5
+STU063,1,Computer Networks,60,77.5
+STU063,1,Statistics,77,77.5
+STU063,2,Mathematics,68,75.2
+STU063,2,Python Programming,62,75.2
+STU063,2,Data Structures,79,75.2
+STU063,2,Computer Networks,70,75.2
+STU063,2,Statistics,55,75.2
+STU063,3,Mathematics,74,74.5
+STU063,3,Python Programming,65,74.5
+STU063,3,Data Structures,77,74.5
+STU063,3,Computer Networks,62,74.5
+STU063,3,Statistics,66,74.5
+STU064,1,Mathematics,84,97.5
+STU064,1,Python Programming,94,97.5
+STU064,1,Data Structures,98,97.5
+STU064,1,Computer Networks,66,97.5
+STU064,1,Statistics,80,97.5
+STU064,2,Mathematics,66,90.0
+STU064,2,Python Programming,65,90.0
+STU064,2,Data Structures,72,90.0
+STU064,2,Computer Networks,62,90.0
+STU064,2,Statistics,86,90.0
+STU064,3,Mathematics,82,100.0
+STU064,3,Python Programming,67,100.0
+STU064,3,Data Structures,95,100.0
+STU064,3,Computer Networks,90,100.0
+STU064,3,Statistics,85,100.0
+STU065,1,Mathematics,90,81.8
+STU065,1,Python Programming,82,81.8
+STU065,1,Data Structures,73,81.8
+STU065,1,Computer Networks,49,81.8
+STU065,1,Statistics,66,81.8
+STU065,2,Mathematics,65,94.2
+STU065,2,Python Programming,83,94.2
+STU065,2,Data Structures,88,94.2
+STU065,2,Computer Networks,63,94.2
+STU065,2,Statistics,82,94.2
+STU065,3,Mathematics,76,79.7
+STU065,3,Python Programming,75,79.7
+STU065,3,Data Structures,75,79.7
+STU065,3,Computer Networks,71,79.7
+STU065,3,Statistics,76,79.7
+STU066,1,Mathematics,76,96.1
+STU066,1,Python Programming,80,96.1
+STU066,1,Data Structures,58,96.1
+STU066,1,Computer Networks,83,96.1
+STU066,1,Statistics,81,96.1
+STU066,2,Mathematics,62,92.5
+STU066,2,Python Programming,83,92.5
+STU066,2,Data Structures,78,92.5
+STU066,2,Computer Networks,81,92.5
+STU066,2,Statistics,78,92.5
+STU066,3,Mathematics,84,100.0
+STU066,3,Python Programming,65,100.0
+STU066,3,Data Structures,91,100.0
+STU066,3,Computer Networks,97,100.0
+STU066,3,Statistics,94,100.0
+STU067,1,Mathematics,78,87.3
+STU067,1,Python Programming,53,87.3
+STU067,1,Data Structures,58,87.3
+STU067,1,Computer Networks,68,87.3
+STU067,1,Statistics,64,87.3
+STU067,2,Mathematics,65,88.0
+STU067,2,Python Programming,65,88.0
+STU067,2,Data Structures,58,88.0
+STU067,2,Computer Networks,77,88.0
+STU067,2,Statistics,56,88.0
+STU067,3,Mathematics,51,89.4
+STU067,3,Python Programming,52,89.4
+STU067,3,Data Structures,43,89.4
+STU067,3,Computer Networks,65,89.4
+STU067,3,Statistics,56,89.4
+STU068,1,Mathematics,58,67.2
+STU068,1,Python Programming,52,67.2
+STU068,1,Data Structures,60,67.2
+STU068,1,Computer Networks,59,67.2
+STU068,1,Statistics,50,67.2
+STU068,2,Mathematics,46,74.4
+STU068,2,Python Programming,65,74.4
+STU068,2,Data Structures,46,74.4
+STU068,2,Computer Networks,72,74.4
+STU068,2,Statistics,71,74.4
+STU068,3,Mathematics,68,71.5
+STU068,3,Python Programming,57,71.5
+STU068,3,Data Structures,61,71.5
+STU068,3,Computer Networks,68,71.5
+STU068,3,Statistics,57,71.5
+STU069,1,Mathematics,54,64.1
+STU069,1,Python Programming,78,64.1
+STU069,1,Data Structures,87,64.1
+STU069,1,Computer Networks,84,64.1
+STU069,1,Statistics,57,64.1
+STU069,2,Mathematics,78,70.3
+STU069,2,Python Programming,55,70.3
+STU069,2,Data Structures,76,70.3
+STU069,2,Computer Networks,64,70.3
+STU069,2,Statistics,80,70.3
+STU069,3,Mathematics,69,76.6
+STU069,3,Python Programming,64,76.6
+STU069,3,Data Structures,52,76.6
+STU069,3,Computer Networks,72,76.6
+STU069,3,Statistics,72,76.6
+STU070,1,Mathematics,57,96.7
+STU070,1,Python Programming,61,96.7
+STU070,1,Data Structures,75,96.7
+STU070,1,Computer Networks,72,96.7
+STU070,1,Statistics,67,96.7
+STU070,2,Mathematics,72,97.3
+STU070,2,Python Programming,65,97.3
+STU070,2,Data Structures,72,97.3
+STU070,2,Computer Networks,61,97.3
+STU070,2,Statistics,76,97.3
+STU070,3,Mathematics,41,93.6
+STU070,3,Python Programming,65,93.6
+STU070,3,Data Structures,79,93.6
+STU070,3,Computer Networks,67,93.6
+STU070,3,Statistics,58,93.6
+STU071,1,Mathematics,63,91.3
+STU071,1,Python Programming,50,91.3
+STU071,1,Data Structures,37,91.3
+STU071,1,Computer Networks,44,91.3
+STU071,1,Statistics,43,91.3
+STU071,2,Mathematics,52,94.6
+STU071,2,Python Programming,46,94.6
+STU071,2,Data Structures,66,94.6
+STU071,2,Computer Networks,40,94.6
+STU071,2,Statistics,73,94.6
+STU071,3,Mathematics,49,93.6
+STU071,3,Python Programming,43,93.6
+STU071,3,Data Structures,55,93.6
+STU071,3,Computer Networks,42,93.6
+STU071,3,Statistics,36,93.6
+STU072,1,Mathematics,41,77.2
+STU072,1,Python Programming,40,77.2
+STU072,1,Data Structures,67,77.2
+STU072,1,Computer Networks,48,77.2
+STU072,1,Statistics,53,77.2
+STU072,2,Mathematics,41,80.8
+STU072,2,Python Programming,59,80.8
+STU072,2,Data Structures,36,80.8
+STU072,2,Computer Networks,46,80.8
+STU072,2,Statistics,46,80.8
+STU072,3,Mathematics,52,78.6
+STU072,3,Python Programming,46,78.6
+STU072,3,Data Structures,56,78.6
+STU072,3,Computer Networks,55,78.6
+STU072,3,Statistics,55,78.6
+STU073,1,Mathematics,50,77.2
+STU073,1,Python Programming,53,77.2
+STU073,1,Data Structures,67,77.2
+STU073,1,Computer Networks,37,77.2
+STU073,1,Statistics,61,77.2
+STU073,2,Mathematics,60,85.9
+STU073,2,Python Programming,56,85.9
+STU073,2,Data Structures,47,85.9
+STU073,2,Computer Networks,54,85.9
+STU073,2,Statistics,54,85.9
+STU073,3,Mathematics,48,79.8
+STU073,3,Python Programming,47,79.8
+STU073,3,Data Structures,39,79.8
+STU073,3,Computer Networks,58,79.8
+STU073,3,Statistics,62,79.8
+STU074,1,Mathematics,81,97.0
+STU074,1,Python Programming,79,97.0
+STU074,1,Data Structures,73,97.0
+STU074,1,Computer Networks,69,97.0
+STU074,1,Statistics,100,97.0
+STU074,2,Mathematics,81,98.0
+STU074,2,Python Programming,63,98.0
+STU074,2,Data Structures,87,98.0
+STU074,2,Computer Networks,76,98.0
+STU074,2,Statistics,68,98.0
+STU074,3,Mathematics,100,96.1
+STU074,3,Python Programming,88,96.1
+STU074,3,Data Structures,80,96.1
+STU074,3,Computer Networks,97,96.1
+STU074,3,Statistics,85,96.1
+STU075,1,Mathematics,70,73.3
+STU075,1,Python Programming,65,73.3
+STU075,1,Data Structures,54,73.3
+STU075,1,Computer Networks,65,73.3
+STU075,1,Statistics,66,73.3
+STU075,2,Mathematics,39,71.2
+STU075,2,Python Programming,67,71.2
+STU075,2,Data Structures,58,71.2
+STU075,2,Computer Networks,77,71.2
+STU075,2,Statistics,62,71.2
+STU075,3,Mathematics,78,71.8
+STU075,3,Python Programming,65,71.8
+STU075,3,Data Structures,77,71.8
+STU075,3,Computer Networks,58,71.8
+STU075,3,Statistics,74,71.8
+STU076,1,Mathematics,67,80.7
+STU076,1,Python Programming,60,80.7
+STU076,1,Data Structures,62,80.7
+STU076,1,Computer Networks,79,80.7
+STU076,1,Statistics,81,80.7
+STU076,2,Mathematics,63,74.9
+STU076,2,Python Programming,86,74.9
+STU076,2,Data Structures,100,74.9
+STU076,2,Computer Networks,77,74.9
+STU076,2,Statistics,82,74.9
+STU076,3,Mathematics,62,65.4
+STU076,3,Python Programming,58,65.4
+STU076,3,Data Structures,88,65.4
+STU076,3,Computer Networks,74,65.4
+STU076,3,Statistics,78,65.4
+STU077,1,Mathematics,63,92.3
+STU077,1,Python Programming,68,92.3
+STU077,1,Data Structures,58,92.3
+STU077,1,Computer Networks,58,92.3
+STU077,1,Statistics,50,92.3
+STU077,2,Mathematics,50,89.1
+STU077,2,Python Programming,61,89.1
+STU077,2,Data Structures,60,89.1
+STU077,2,Computer Networks,39,89.1
+STU077,2,Statistics,54,89.1
+STU077,3,Mathematics,68,87.4
+STU077,3,Python Programming,76,87.4
+STU077,3,Data Structures,71,87.4
+STU077,3,Computer Networks,64,87.4
+STU077,3,Statistics,63,87.4
+STU078,1,Mathematics,73,78.8
+STU078,1,Python Programming,67,78.8
+STU078,1,Data Structures,72,78.8
+STU078,1,Computer Networks,66,78.8
+STU078,1,Statistics,76,78.8
+STU078,2,Mathematics,83,70.2
+STU078,2,Python Programming,69,70.2
+STU078,2,Data Structures,47,70.2
+STU078,2,Computer Networks,58,70.2
+STU078,2,Statistics,76,70.2
+STU078,3,Mathematics,61,83.6
+STU078,3,Python Programming,63,83.6
+STU078,3,Data Structures,71,83.6
+STU078,3,Computer Networks,74,83.6
+STU078,3,Statistics,78,83.6
+STU079,1,Mathematics,72,83.9
+STU079,1,Python Programming,74,83.9
+STU079,1,Data Structures,73,83.9
+STU079,1,Computer Networks,75,83.9
+STU079,1,Statistics,83,83.9
+STU079,2,Mathematics,77,79.8
+STU079,2,Python Programming,75,79.8
+STU079,2,Data Structures,75,79.8
+STU079,2,Computer Networks,96,79.8
+STU079,2,Statistics,72,79.8
+STU079,3,Mathematics,100,88.6
+STU079,3,Python Programming,76,88.6
+STU079,3,Data Structures,81,88.6
+STU079,3,Computer Networks,71,88.6
+STU079,3,Statistics,78,88.6
+STU080,1,Mathematics,74,81.6
+STU080,1,Python Programming,60,81.6
+STU080,1,Data Structures,56,81.6
+STU080,1,Computer Networks,87,81.6
+STU080,1,Statistics,67,81.6
+STU080,2,Mathematics,71,76.2
+STU080,2,Python Programming,57,76.2
+STU080,2,Data Structures,60,76.2
+STU080,2,Computer Networks,59,76.2
+STU080,2,Statistics,70,76.2
+STU080,3,Mathematics,69,79.0
+STU080,3,Python Programming,66,79.0
+STU080,3,Data Structures,52,79.0
+STU080,3,Computer Networks,68,79.0
+STU080,3,Statistics,57,79.0
+STU081,1,Mathematics,81,90.6
+STU081,1,Python Programming,79,90.6
+STU081,1,Data Structures,84,90.6
+STU081,1,Computer Networks,100,90.6
+STU081,1,Statistics,58,90.6
+STU081,2,Mathematics,62,81.7
+STU081,2,Python Programming,69,81.7
+STU081,2,Data Structures,58,81.7
+STU081,2,Computer Networks,74,81.7
+STU081,2,Statistics,75,81.7
+STU081,3,Mathematics,76,91.8
+STU081,3,Python Programming,100,91.8
+STU081,3,Data Structures,79,91.8
+STU081,3,Computer Networks,59,91.8
+STU081,3,Statistics,71,91.8
+STU082,1,Mathematics,56,95.6
+STU082,1,Python Programming,80,95.6
+STU082,1,Data Structures,64,95.6
+STU082,1,Computer Networks,66,95.6
+STU082,1,Statistics,53,95.6
+STU082,2,Mathematics,44,97.8
+STU082,2,Python Programming,60,97.8
+STU082,2,Data Structures,60,97.8
+STU082,2,Computer Networks,59,97.8
+STU082,2,Statistics,56,97.8
+STU082,3,Mathematics,71,97.7
+STU082,3,Python Programming,74,97.7
+STU082,3,Data Structures,59,97.7
+STU082,3,Computer Networks,58,97.7
+STU082,3,Statistics,70,97.7
+STU083,1,Mathematics,72,86.1
+STU083,1,Python Programming,74,86.1
+STU083,1,Data Structures,77,86.1
+STU083,1,Computer Networks,52,86.1
+STU083,1,Statistics,64,86.1
+STU083,2,Mathematics,48,81.1
+STU083,2,Python Programming,63,81.1
+STU083,2,Data Structures,52,81.1
+STU083,2,Computer Networks,62,81.1
+STU083,2,Statistics,56,81.1
+STU083,3,Mathematics,70,86.4
+STU083,3,Python Programming,85,86.4
+STU083,3,Data Structures,64,86.4
+STU083,3,Computer Networks,67,86.4
+STU083,3,Statistics,55,86.4
+STU084,1,Mathematics,51,84.7
+STU084,1,Python Programming,60,84.7
+STU084,1,Data Structures,58,84.7
+STU084,1,Computer Networks,51,84.7
+STU084,1,Statistics,60,84.7
+STU084,2,Mathematics,74,82.3
+STU084,2,Python Programming,68,82.3
+STU084,2,Data Structures,55,82.3
+STU084,2,Computer Networks,46,82.3
+STU084,2,Statistics,58,82.3
+STU084,3,Mathematics,67,91.0
+STU084,3,Python Programming,73,91.0
+STU084,3,Data Structures,41,91.0
+STU084,3,Computer Networks,76,91.0
+STU084,3,Statistics,57,91.0
+STU085,1,Mathematics,51,65.8
+STU085,1,Python Programming,21,65.8
+STU085,1,Data Structures,35,65.8
+STU085,1,Computer Networks,45,65.8
+STU085,1,Statistics,45,65.8
+STU085,2,Mathematics,46,66.5
+STU085,2,Python Programming,29,66.5
+STU085,2,Data Structures,41,66.5
+STU085,2,Computer Networks,51,66.5
+STU085,2,Statistics,39,66.5
+STU085,3,Mathematics,21,67.6
+STU085,3,Python Programming,38,67.6
+STU085,3,Data Structures,68,67.6
+STU085,3,Computer Networks,44,67.6
+STU085,3,Statistics,33,67.6
+STU086,1,Mathematics,76,85.9
+STU086,1,Python Programming,77,85.9
+STU086,1,Data Structures,74,85.9
+STU086,1,Computer Networks,78,85.9
+STU086,1,Statistics,97,85.9
+STU086,2,Mathematics,86,81.1
+STU086,2,Python Programming,86,81.1
+STU086,2,Data Structures,68,81.1
+STU086,2,Computer Networks,85,81.1
+STU086,2,Statistics,85,81.1
+STU086,3,Mathematics,77,78.5
+STU086,3,Python Programming,75,78.5
+STU086,3,Data Structures,69,78.5
+STU086,3,Computer Networks,51,78.5
+STU086,3,Statistics,77,78.5
+STU087,1,Mathematics,60,81.3
+STU087,1,Python Programming,72,81.3
+STU087,1,Data Structures,59,81.3
+STU087,1,Computer Networks,66,81.3
+STU087,1,Statistics,63,81.3
+STU087,2,Mathematics,65,76.7
+STU087,2,Python Programming,58,76.7
+STU087,2,Data Structures,63,76.7
+STU087,2,Computer Networks,82,76.7
+STU087,2,Statistics,60,76.7
+STU087,3,Mathematics,66,85.2
+STU087,3,Python Programming,41,85.2
+STU087,3,Data Structures,68,85.2
+STU087,3,Computer Networks,41,85.2
+STU087,3,Statistics,81,85.2
+STU088,1,Mathematics,46,66.2
+STU088,1,Python Programming,63,66.2
+STU088,1,Data Structures,58,66.2
+STU088,1,Computer Networks,55,66.2
+STU088,1,Statistics,64,66.2
+STU088,2,Mathematics,78,76.7
+STU088,2,Python Programming,83,76.7
+STU088,2,Data Structures,64,76.7
+STU088,2,Computer Networks,47,76.7
+STU088,2,Statistics,69,76.7
+STU088,3,Mathematics,61,67.2
+STU088,3,Python Programming,82,67.2
+STU088,3,Data Structures,72,67.2
+STU088,3,Computer Networks,72,67.2
+STU088,3,Statistics,75,67.2
+STU089,1,Mathematics,47,68.5
+STU089,1,Python Programming,69,68.5
+STU089,1,Data Structures,69,68.5
+STU089,1,Computer Networks,79,68.5
+STU089,1,Statistics,85,68.5
+STU089,2,Mathematics,77,70.8
+STU089,2,Python Programming,97,70.8
+STU089,2,Data Structures,84,70.8
+STU089,2,Computer Networks,82,70.8
+STU089,2,Statistics,70,70.8
+STU089,3,Mathematics,70,74.0
+STU089,3,Python Programming,70,74.0
+STU089,3,Data Structures,85,74.0
+STU089,3,Computer Networks,67,74.0
+STU089,3,Statistics,49,74.0
+STU090,1,Mathematics,70,78.8
+STU090,1,Python Programming,67,78.8
+STU090,1,Data Structures,76,78.8
+STU090,1,Computer Networks,54,78.8
+STU090,1,Statistics,67,78.8
+STU090,2,Mathematics,78,72.0
+STU090,2,Python Programming,82,72.0
+STU090,2,Data Structures,68,72.0
+STU090,2,Computer Networks,50,72.0
+STU090,2,Statistics,80,72.0
+STU090,3,Mathematics,60,78.3
+STU090,3,Python Programming,66,78.3
+STU090,3,Data Structures,67,78.3
+STU090,3,Computer Networks,63,78.3
+STU090,3,Statistics,78,78.3
+STU091,1,Mathematics,71,92.3
+STU091,1,Python Programming,68,92.3
+STU091,1,Data Structures,58,92.3
+STU091,1,Computer Networks,78,92.3
+STU091,1,Statistics,75,92.3
+STU091,2,Mathematics,92,87.5
+STU091,2,Python Programming,58,87.5
+STU091,2,Data Structures,58,87.5
+STU091,2,Computer Networks,85,87.5
+STU091,2,Statistics,90,87.5
+STU091,3,Mathematics,57,93.1
+STU091,3,Python Programming,61,93.1
+STU091,3,Data Structures,74,93.1
+STU091,3,Computer Networks,94,93.1
+STU091,3,Statistics,77,93.1
+STU092,1,Mathematics,58,77.2
+STU092,1,Python Programming,62,77.2
+STU092,1,Data Structures,79,77.2
+STU092,1,Computer Networks,46,77.2
+STU092,1,Statistics,75,77.2
+STU092,2,Mathematics,52,69.0
+STU092,2,Python Programming,51,69.0
+STU092,2,Data Structures,62,69.0
+STU092,2,Computer Networks,70,69.0
+STU092,2,Statistics,62,69.0
+STU092,3,Mathematics,73,69.1
+STU092,3,Python Programming,72,69.1
+STU092,3,Data Structures,88,69.1
+STU092,3,Computer Networks,59,69.1
+STU092,3,Statistics,62,69.1
+STU093,1,Mathematics,56,80.2
+STU093,1,Python Programming,64,80.2
+STU093,1,Data Structures,49,80.2
+STU093,1,Computer Networks,54,80.2
+STU093,1,Statistics,62,80.2
+STU093,2,Mathematics,42,74.7
+STU093,2,Python Programming,48,74.7
+STU093,2,Data Structures,45,74.7
+STU093,2,Computer Networks,58,74.7
+STU093,2,Statistics,51,74.7
+STU093,3,Mathematics,76,79.4
+STU093,3,Python Programming,68,79.4
+STU093,3,Data Structures,59,79.4
+STU093,3,Computer Networks,56,79.4
+STU093,3,Statistics,59,79.4
+STU094,1,Mathematics,63,73.5
+STU094,1,Python Programming,41,73.5
+STU094,1,Data Structures,62,73.5
+STU094,1,Computer Networks,68,73.5
+STU094,1,Statistics,61,73.5
+STU094,2,Mathematics,67,77.3
+STU094,2,Python Programming,65,77.3
+STU094,2,Data Structures,63,77.3
+STU094,2,Computer Networks,66,77.3
+STU094,2,Statistics,77,77.3
+STU094,3,Mathematics,65,82.4
+STU094,3,Python Programming,78,82.4
+STU094,3,Data Structures,61,82.4
+STU094,3,Computer Networks,81,82.4
+STU094,3,Statistics,95,82.4
+STU095,1,Mathematics,55,76.5
+STU095,1,Python Programming,47,76.5
+STU095,1,Data Structures,42,76.5
+STU095,1,Computer Networks,51,76.5
+STU095,1,Statistics,48,76.5
+STU095,2,Mathematics,52,87.6
+STU095,2,Python Programming,57,87.6
+STU095,2,Data Structures,43,87.6
+STU095,2,Computer Networks,41,87.6
+STU095,2,Statistics,67,87.6
+STU095,3,Mathematics,43,84.4
+STU095,3,Python Programming,48,84.4
+STU095,3,Data Structures,60,84.4
+STU095,3,Computer Networks,53,84.4
+STU095,3,Statistics,33,84.4
+STU096,1,Mathematics,32,91.2
+STU096,1,Python Programming,68,91.2
+STU096,1,Data Structures,54,91.2
+STU096,1,Computer Networks,47,91.2
+STU096,1,Statistics,47,91.2
+STU096,2,Mathematics,60,96.5
+STU096,2,Python Programming,56,96.5
+STU096,2,Data Structures,53,96.5
+STU096,2,Computer Networks,51,96.5
+STU096,2,Statistics,66,96.5
+STU096,3,Mathematics,58,90.0
+STU096,3,Python Programming,55,90.0
+STU096,3,Data Structures,53,90.0
+STU096,3,Computer Networks,46,90.0
+STU096,3,Statistics,61,90.0
+STU097,1,Mathematics,70,86.1
+STU097,1,Python Programming,32,86.1
+STU097,1,Data Structures,52,86.1
+STU097,1,Computer Networks,31,86.1
+STU097,1,Statistics,50,86.1
+STU097,2,Mathematics,48,85.8
+STU097,2,Python Programming,29,85.8
+STU097,2,Data Structures,57,85.8
+STU097,2,Computer Networks,64,85.8
+STU097,2,Statistics,67,85.8
+STU097,3,Mathematics,74,94.9
+STU097,3,Python Programming,67,94.9
+STU097,3,Data Structures,45,94.9
+STU097,3,Computer Networks,57,94.9
+STU097,3,Statistics,62,94.9
+STU098,1,Mathematics,64,100.0
+STU098,1,Python Programming,72,100.0
+STU098,1,Data Structures,57,100.0
+STU098,1,Computer Networks,55,100.0
+STU098,1,Statistics,63,100.0
+STU098,2,Mathematics,73,99.5
+STU098,2,Python Programming,48,99.5
+STU098,2,Data Structures,66,99.5
+STU098,2,Computer Networks,56,99.5
+STU098,2,Statistics,63,99.5
+STU098,3,Mathematics,77,100.0
+STU098,3,Python Programming,65,100.0
+STU098,3,Data Structures,66,100.0
+STU098,3,Computer Networks,53,100.0
+STU098,3,Statistics,86,100.0
+STU099,1,Mathematics,61,74.0
+STU099,1,Python Programming,80,74.0
+STU099,1,Data Structures,69,74.0
+STU099,1,Computer Networks,48,74.0
+STU099,1,Statistics,80,74.0
+STU099,2,Mathematics,75,83.9
+STU099,2,Python Programming,84,83.9
+STU099,2,Data Structures,61,83.9
+STU099,2,Computer Networks,61,83.9
+STU099,2,Statistics,72,83.9
+STU099,3,Mathematics,82,70.5
+STU099,3,Python Programming,67,70.5
+STU099,3,Data Structures,67,70.5
+STU099,3,Computer Networks,53,70.5
+STU099,3,Statistics,68,70.5
+STU100,1,Mathematics,68,72.0
+STU100,1,Python Programming,44,72.0
+STU100,1,Data Structures,42,72.0
+STU100,1,Computer Networks,65,72.0
+STU100,1,Statistics,54,72.0
+STU100,2,Mathematics,70,81.1
+STU100,2,Python Programming,46,81.1
+STU100,2,Data Structures,52,81.1
+STU100,2,Computer Networks,54,81.1
+STU100,2,Statistics,47,81.1
+STU100,3,Mathematics,70,81.6
+STU100,3,Python Programming,54,81.6
+STU100,3,Data Structures,53,81.6
+STU100,3,Computer Networks,63,81.6
+STU100,3,Statistics,53,81.6
+STU101,1,Mathematics,50,75.9
+STU101,1,Python Programming,73,75.9
+STU101,1,Data Structures,55,75.9
+STU101,1,Computer Networks,74,75.9
+STU101,1,Statistics,55,75.9
+STU101,2,Mathematics,44,81.3
+STU101,2,Python Programming,75,81.3
+STU101,2,Data Structures,52,81.3
+STU101,2,Computer Networks,61,81.3
+STU101,2,Statistics,58,81.3
+STU101,3,Mathematics,69,77.2
+STU101,3,Python Programming,53,77.2
+STU101,3,Data Structures,54,77.2
+STU101,3,Computer Networks,59,77.2
+STU101,3,Statistics,51,77.2
+STU102,1,Mathematics,80,82.8
+STU102,1,Python Programming,82,82.8
+STU102,1,Data Structures,74,82.8
+STU102,1,Computer Networks,88,82.8
+STU102,1,Statistics,98,82.8
+STU102,2,Mathematics,89,85.4
+STU102,2,Python Programming,100,85.4
+STU102,2,Data Structures,87,85.4
+STU102,2,Computer Networks,66,85.4
+STU102,2,Statistics,91,85.4
+STU102,3,Mathematics,85,89.5
+STU102,3,Python Programming,76,89.5
+STU102,3,Data Structures,90,89.5
+STU102,3,Computer Networks,72,89.5
+STU102,3,Statistics,90,89.5
+STU103,1,Mathematics,50,78.6
+STU103,1,Python Programming,59,78.6
+STU103,1,Data Structures,54,78.6
+STU103,1,Computer Networks,72,78.6
+STU103,1,Statistics,71,78.6
+STU103,2,Mathematics,57,86.6
+STU103,2,Python Programming,73,86.6
+STU103,2,Data Structures,51,86.6
+STU103,2,Computer Networks,71,86.6
+STU103,2,Statistics,78,86.6
+STU103,3,Mathematics,38,86.7
+STU103,3,Python Programming,69,86.7
+STU103,3,Data Structures,63,86.7
+STU103,3,Computer Networks,65,86.7
+STU103,3,Statistics,75,86.7
+STU104,1,Mathematics,73,70.6
+STU104,1,Python Programming,73,70.6
+STU104,1,Data Structures,71,70.6
+STU104,1,Computer Networks,81,70.6
+STU104,1,Statistics,62,70.6
+STU104,2,Mathematics,76,67.8
+STU104,2,Python Programming,67,67.8
+STU104,2,Data Structures,67,67.8
+STU104,2,Computer Networks,63,67.8
+STU104,2,Statistics,73,67.8
+STU104,3,Mathematics,65,63.4
+STU104,3,Python Programming,94,63.4
+STU104,3,Data Structures,70,63.4
+STU104,3,Computer Networks,76,63.4
+STU104,3,Statistics,75,63.4
+STU105,1,Mathematics,71,92.7
+STU105,1,Python Programming,47,92.7
+STU105,1,Data Structures,60,92.7
+STU105,1,Computer Networks,47,92.7
+STU105,1,Statistics,40,92.7
+STU105,2,Mathematics,54,90.4
+STU105,2,Python Programming,57,90.4
+STU105,2,Data Structures,64,90.4
+STU105,2,Computer Networks,61,90.4
+STU105,2,Statistics,56,90.4
+STU105,3,Mathematics,45,89.7
+STU105,3,Python Programming,62,89.7
+STU105,3,Data Structures,57,89.7
+STU105,3,Computer Networks,62,89.7
+STU105,3,Statistics,66,89.7
+STU106,1,Mathematics,72,82.1
+STU106,1,Python Programming,57,82.1
+STU106,1,Data Structures,53,82.1
+STU106,1,Computer Networks,43,82.1
+STU106,1,Statistics,82,82.1
+STU106,2,Mathematics,74,90.7
+STU106,2,Python Programming,65,90.7
+STU106,2,Data Structures,64,90.7
+STU106,2,Computer Networks,62,90.7
+STU106,2,Statistics,96,90.7
+STU106,3,Mathematics,59,86.3
+STU106,3,Python Programming,84,86.3
+STU106,3,Data Structures,60,86.3
+STU106,3,Computer Networks,73,86.3
+STU106,3,Statistics,81,86.3
+STU107,1,Mathematics,58,99.0
+STU107,1,Python Programming,52,99.0
+STU107,1,Data Structures,51,99.0
+STU107,1,Computer Networks,71,99.0
+STU107,1,Statistics,58,99.0
+STU107,2,Mathematics,67,100.0
+STU107,2,Python Programming,64,100.0
+STU107,2,Data Structures,54,100.0
+STU107,2,Computer Networks,64,100.0
+STU107,2,Statistics,54,100.0
+STU107,3,Mathematics,52,100.0
+STU107,3,Python Programming,53,100.0
+STU107,3,Data Structures,60,100.0
+STU107,3,Computer Networks,77,100.0
+STU107,3,Statistics,44,100.0
+STU108,1,Mathematics,62,96.5
+STU108,1,Python Programming,60,96.5
+STU108,1,Data Structures,57,96.5
+STU108,1,Computer Networks,64,96.5
+STU108,1,Statistics,61,96.5
+STU108,2,Mathematics,76,100.0
+STU108,2,Python Programming,51,100.0
+STU108,2,Data Structures,67,100.0
+STU108,2,Computer Networks,72,100.0
+STU108,2,Statistics,58,100.0
+STU108,3,Mathematics,90,100.0
+STU108,3,Python Programming,53,100.0
+STU108,3,Data Structures,93,100.0
+STU108,3,Computer Networks,59,100.0
+STU108,3,Statistics,81,100.0
+STU109,1,Mathematics,74,75.4
+STU109,1,Python Programming,80,75.4
+STU109,1,Data Structures,74,75.4
+STU109,1,Computer Networks,85,75.4
+STU109,1,Statistics,77,75.4
+STU109,2,Mathematics,85,79.0
+STU109,2,Python Programming,70,79.0
+STU109,2,Data Structures,64,79.0
+STU109,2,Computer Networks,70,79.0
+STU109,2,Statistics,73,79.0
+STU109,3,Mathematics,96,78.8
+STU109,3,Python Programming,94,78.8
+STU109,3,Data Structures,81,78.8
+STU109,3,Computer Networks,71,78.8
+STU109,3,Statistics,98,78.8
+STU110,1,Mathematics,33,77.8
+STU110,1,Python Programming,27,77.8
+STU110,1,Data Structures,46,77.8
+STU110,1,Computer Networks,32,77.8
+STU110,1,Statistics,74,77.8
+STU110,2,Mathematics,59,79.7
+STU110,2,Python Programming,43,79.7
+STU110,2,Data Structures,46,79.7
+STU110,2,Computer Networks,23,79.7
+STU110,2,Statistics,38,79.7
+STU110,3,Mathematics,21,74.0
+STU110,3,Python Programming,29,74.0
+STU110,3,Data Structures,35,74.0
+STU110,3,Computer Networks,33,74.0
+STU110,3,Statistics,48,74.0
+STU111,1,Mathematics,80,70.4
+STU111,1,Python Programming,67,70.4
+STU111,1,Data Structures,68,70.4
+STU111,1,Computer Networks,71,70.4
+STU111,1,Statistics,71,70.4
+STU111,2,Mathematics,73,64.4
+STU111,2,Python Programming,66,64.4
+STU111,2,Data Structures,59,64.4
+STU111,2,Computer Networks,60,64.4
+STU111,2,Statistics,57,64.4
+STU111,3,Mathematics,81,66.2
+STU111,3,Python Programming,67,66.2
+STU111,3,Data Structures,56,66.2
+STU111,3,Computer Networks,81,66.2
+STU111,3,Statistics,69,66.2
+STU112,1,Mathematics,69,80.7
+STU112,1,Python Programming,56,80.7
+STU112,1,Data Structures,71,80.7
+STU112,1,Computer Networks,62,80.7
+STU112,1,Statistics,89,80.7
+STU112,2,Mathematics,88,74.1
+STU112,2,Python Programming,84,74.1
+STU112,2,Data Structures,84,74.1
+STU112,2,Computer Networks,57,74.1
+STU112,2,Statistics,79,74.1
+STU112,3,Mathematics,63,73.9
+STU112,3,Python Programming,62,73.9
+STU112,3,Data Structures,75,73.9
+STU112,3,Computer Networks,75,73.9
+STU112,3,Statistics,73,73.9
+STU113,1,Mathematics,67,82.2
+STU113,1,Python Programming,69,82.2
+STU113,1,Data Structures,66,82.2
+STU113,1,Computer Networks,49,82.2
+STU113,1,Statistics,32,82.2
+STU113,2,Mathematics,52,87.4
+STU113,2,Python Programming,75,87.4
+STU113,2,Data Structures,70,87.4
+STU113,2,Computer Networks,58,87.4
+STU113,2,Statistics,58,87.4
+STU113,3,Mathematics,70,94.5
+STU113,3,Python Programming,72,94.5
+STU113,3,Data Structures,74,94.5
+STU113,3,Computer Networks,52,94.5
+STU113,3,Statistics,74,94.5
+STU114,1,Mathematics,38,85.5
+STU114,1,Python Programming,52,85.5
+STU114,1,Data Structures,46,85.5
+STU114,1,Computer Networks,48,85.5
+STU114,1,Statistics,69,85.5
+STU114,2,Mathematics,45,96.2
+STU114,2,Python Programming,51,96.2
+STU114,2,Data Structures,33,96.2
+STU114,2,Computer Networks,64,96.2
+STU114,2,Statistics,46,96.2
+STU114,3,Mathematics,60,100.0
+STU114,3,Python Programming,59,100.0
+STU114,3,Data Structures,51,100.0
+STU114,3,Computer Networks,59,100.0
+STU114,3,Statistics,64,100.0
+STU115,1,Mathematics,87,72.3
+STU115,1,Python Programming,62,72.3
+STU115,1,Data Structures,77,72.3
+STU115,1,Computer Networks,60,72.3
+STU115,1,Statistics,68,72.3
+STU115,2,Mathematics,82,75.7
+STU115,2,Python Programming,67,75.7
+STU115,2,Data Structures,77,75.7
+STU115,2,Computer Networks,70,75.7
+STU115,2,Statistics,83,75.7
+STU115,3,Mathematics,64,84.3
+STU115,3,Python Programming,58,84.3
+STU115,3,Data Structures,92,84.3
+STU115,3,Computer Networks,78,84.3
+STU115,3,Statistics,69,84.3
+STU116,1,Mathematics,44,83.3
+STU116,1,Python Programming,56,83.3
+STU116,1,Data Structures,52,83.3
+STU116,1,Computer Networks,38,83.3
+STU116,1,Statistics,71,83.3
+STU116,2,Mathematics,59,87.4
+STU116,2,Python Programming,57,87.4
+STU116,2,Data Structures,60,87.4
+STU116,2,Computer Networks,70,87.4
+STU116,2,Statistics,58,87.4
+STU116,3,Mathematics,42,83.2
+STU116,3,Python Programming,49,83.2
+STU116,3,Data Structures,74,83.2
+STU116,3,Computer Networks,64,83.2
+STU116,3,Statistics,56,83.2
+STU117,1,Mathematics,50,63.5
+STU117,1,Python Programming,54,63.5
+STU117,1,Data Structures,64,63.5
+STU117,1,Computer Networks,61,63.5
+STU117,1,Statistics,71,63.5
+STU117,2,Mathematics,70,66.6
+STU117,2,Python Programming,66,66.6
+STU117,2,Data Structures,61,66.6
+STU117,2,Computer Networks,55,66.6
+STU117,2,Statistics,66,66.6
+STU117,3,Mathematics,64,58.5
+STU117,3,Python Programming,70,58.5
+STU117,3,Data Structures,62,58.5
+STU117,3,Computer Networks,72,58.5
+STU117,3,Statistics,75,58.5
+STU118,1,Mathematics,58,84.4
+STU118,1,Python Programming,57,84.4
+STU118,1,Data Structures,63,84.4
+STU118,1,Computer Networks,60,84.4
+STU118,1,Statistics,57,84.4
+STU118,2,Mathematics,63,77.7
+STU118,2,Python Programming,77,77.7
+STU118,2,Data Structures,66,77.7
+STU118,2,Computer Networks,89,77.7
+STU118,2,Statistics,69,77.7
+STU118,3,Mathematics,74,83.4
+STU118,3,Python Programming,90,83.4
+STU118,3,Data Structures,59,83.4
+STU118,3,Computer Networks,77,83.4
+STU118,3,Statistics,73,83.4
+STU119,1,Mathematics,77,76.4
+STU119,1,Python Programming,84,76.4
+STU119,1,Data Structures,65,76.4
+STU119,1,Computer Networks,71,76.4
+STU119,1,Statistics,97,76.4
+STU119,2,Mathematics,80,71.1
+STU119,2,Python Programming,80,71.1
+STU119,2,Data Structures,90,71.1
+STU119,2,Computer Networks,72,71.1
+STU119,2,Statistics,77,71.1
+STU119,3,Mathematics,84,82.2
+STU119,3,Python Programming,100,82.2
+STU119,3,Data Structures,80,82.2
+STU119,3,Computer Networks,100,82.2
+STU119,3,Statistics,81,82.2
+STU120,1,Mathematics,70,84.8
+STU120,1,Python Programming,52,84.8
+STU120,1,Data Structures,55,84.8
+STU120,1,Computer Networks,69,84.8
+STU120,1,Statistics,75,84.8
+STU120,2,Mathematics,66,80.8
+STU120,2,Python Programming,51,80.8
+STU120,2,Data Structures,53,80.8
+STU120,2,Computer Networks,65,80.8
+STU120,2,Statistics,78,80.8
+STU120,3,Mathematics,78,83.0
+STU120,3,Python Programming,63,83.0
+STU120,3,Data Structures,66,83.0
+STU120,3,Computer Networks,60,83.0
+STU120,3,Statistics,59,83.0

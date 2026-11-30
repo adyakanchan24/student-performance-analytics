@@ -560,8 +560,13 @@ def render_data_entry(
         help="Off: duplicates are skipped. On: the new values replace the old record.",
     )
 
-    tab_quick, tab_single, tab_manage = st.tabs(
-        ["Quick Entry (one student, one semester)", "Single Record", f"Manage Entered Records ({len(manual_df)})"]
+    tab_quick, tab_single, tab_bulk, tab_manage = st.tabs(
+        [
+            "Quick Entry (one student, one semester)",
+            "Single Record",
+            "Bulk CSV Upload",
+            f"Manage Entered Records ({len(manual_df)})",
+        ]
     )
 
     # ---- Quick entry -------------------------------------------------
@@ -608,6 +613,36 @@ def render_data_entry(
             if _handle_submission(pd.DataFrame([values]), base_raw, state_key, overwrite, persist):
                 st.rerun()
 
+    # ---- Bulk CSV upload ---------------------------------------------
+    with tab_bulk:
+        st.write("Upload many student records at once. Each row must contain all required fields.")
+        st.caption(f"Required columns: `{', '.join(REQUIRED_COLUMNS)}`")
+        st.download_button(
+            "Download CSV template",
+            data=export_dataframe_to_csv_bytes(empty_records_df()),
+            file_name="student_records_template.csv",
+            mime="text/csv",
+            key="bulk_csv_template",
+        )
+
+        upload_version = st.session_state.get("bulk_upload_version", 0)
+        uploaded_records = st.file_uploader(
+            "Choose a CSV file of student records",
+            type=["csv"],
+            key=f"bulk_records_upload_{upload_version}",
+            help="Use the template columns: student_id, semester, subject, marks, attendance_pct.",
+        )
+        if uploaded_records is not None:
+            upload_df, upload_error = load_csv(uploaded_records)
+            if upload_error:
+                st.error(upload_error)
+            elif upload_df is not None:
+                st.caption(f"Preview: {len(upload_df)} record(s) found.")
+                st.dataframe(upload_df.head(10), hide_index=True, width="stretch")
+                if st.button("Import CSV records", type="primary", key="bulk_import_records"):
+                    if _handle_submission(upload_df, base_raw, state_key, overwrite, persist):
+                        st.session_state["bulk_upload_version"] = upload_version + 1
+                        st.rerun()
     # ---- Manage ------------------------------------------------------
     with tab_manage:
         if manual_df.empty:

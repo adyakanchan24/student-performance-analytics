@@ -41,7 +41,7 @@ student-performance-analytics/
 
 1. **Home / Dashboard**: Dynamic KPI cards (Total Students, Overall Average Marks, Average Attendance, Students At Risk, Population Variance, Attendance–Marks Correlation) and 8 interactive Plotly visualizations updated dynamically by sidebar filters.
 2. **Dataset Explorer**: Preprocessing & data-cleaning audit summary (missing values, duplicates, out-of-range marks/attendance, invalid semesters, standardized dtypes, rejected row inspection) and interactive dataset browser.
-3. **Student Data Entry** *(new)*: Add student records to the existing dataset (default or uploaded CSV) or build a brand-new dataset from scratch. Offers *Quick Entry* (one student + semester, fill all subjects in a table), *Single Record* form, and a *Manage* tab (remove rows, clear, download). Every entry passes the same validation as CSV data (marks/attendance 0-100, valid semester, no blanks, no duplicates) and all dashboards, risk flags, AI summaries and reports update immediately.
+3. **Student Data Entry** *(new)*: Add student records to the existing dataset (default or uploaded CSV) or build a brand-new dataset from scratch. Offers *Quick Entry*, *Single Record*, and *Bulk CSV Upload* with a downloadable template, row preview, shared validation, and duplicate handling, plus a *Manage* tab (remove rows, clear, download). Every entry passes the same validation as CSV data (marks/attendance 0-100, valid semester, no blanks, no duplicates) and all dashboards, risk flags, AI summaries and reports update immediately.
 4. **Mathematical Analysis**: Explicit mathematical formulas and dynamic computations for Arithmetic Mean, Population Variance & Standard Deviation (`ddof=0`), Pearson Correlation (`r` and `p-value`), and Simple Linear Regression (`y = mx + c` across semesters).
 5. **Student Performance Analysis**: Strictly isolated single-student profile view with subject-wise averages, semester trend, risk status per semester, strongest/weakest subjects, AI/fallback summary, and individual PDF export.
 6. **At-Risk Student Identification**: Automated early-warning classification (`High-Priority Risk`, `Critical Academic Risk`, `Attendance Risk`, `No Current Risk Flag`) with category filtering, semester filtering, student search, and CSV export.
@@ -123,7 +123,7 @@ student-performance-analytics/
 2. Choose the dataset mode in the sidebar:
    - **Existing dataset (add records)**: adds to the default CSV (or the CSV you uploaded). Records for the default dataset are saved in `data/added_student_records.csv`; the original CSV is untouched.
    - **New dataset (start from scratch)**: starts empty; enter students and download the result as CSV.
-3. Use **Quick Entry** (student ID + semester, then marks/attendance per subject) or **Single Record**.
+3. Use **Quick Entry**, **Single Record**, or **Bulk CSV Upload**. For a batch, download the CSV template, fill in `student_id`, `semester`, `subject`, `marks`, and `attendance_pct`, then upload and import it.
 4. Rejected rows are shown with the reason; duplicates are skipped unless *Overwrite* is ticked.
 5. Go to the Dashboard / At-Risk / Reports pages: everything recalculates with the new data.
 
